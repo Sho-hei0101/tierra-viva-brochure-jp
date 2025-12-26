@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/brochure", "destination": "/TierraViva_Brochure_JP.pdf", "permanent": false }
+  ]
+}
